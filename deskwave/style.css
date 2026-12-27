@@ -1,0 +1,29 @@
+@font-face{font-family:"Albert Sans";src:url(albert_sans.ttf);font-weight:100 900;font-display:swap}
+:root{--body:#D9E6EE;--key:#F6FAFC;--edge:#567387;--ink:#17344A;--soft:#3D5A6E;--link:#1B587F;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--body:#1B3245;--key:#2C4C64;--edge:#7C9DB3;--ink:#EAF2F7;--soft:#B3C8D6;--link:#9CCBEA}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--body);color:var(--ink);font:400 1.0625rem/1.55 "Albert Sans",sans-serif}
+header,main,footer{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+nav{display:flex;flex-wrap:wrap;column-gap:1.75rem;padding-top:1rem;font-weight:600}
+nav a{display:flex;align-items:center;min-height:48px;color:var(--ink);text-decoration:none}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.4em}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+h1{font-size:clamp(2.75rem,8vw,4.5rem);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:2.5rem 0 1.5rem;text-wrap:balance}
+h2{font-size:1.75rem;line-height:1.2;font-weight:600;margin:3rem 0 .75rem;text-wrap:balance}
+p,ul,ol{max-width:42rem;margin:0 0 1rem}
+ul,ol{padding-left:1.4rem}
+li{margin-bottom:.5rem;padding-left:.25rem}
+li::marker{font-weight:700}
+.lead{font-size:1.375rem;line-height:1.45}
+.first{display:grid;grid-template-columns:1fr 19rem;gap:4rem;align-items:center;padding-top:1.5rem}
+.first img{width:100%;height:auto;border-radius:36px;border:9px solid var(--edge)}
+.gets{margin:0;max-width:42rem}
+.gets div{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding:.75rem 0;align-items:baseline}
+.gets dt{font-size:1.375rem;font-weight:600}
+.gets dd{margin:0;color:var(--soft)}
+.key{display:inline-flex;align-items:center;min-height:56px;padding:0 1.75rem;border-radius:28px;background:var(--key);box-shadow:0 3px 0 var(--edge);color:var(--ink);font-weight:600;text-decoration:none}
+.key:active{transform:translateY(3px);box-shadow:none}
+footer{padding-top:3rem;padding-bottom:3rem;color:var(--soft)}
+@media(max-width:46rem){.first{grid-template-columns:1fr;gap:2rem}.first img{max-width:17rem}}
