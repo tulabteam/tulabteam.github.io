@@ -12,23 +12,37 @@
 <header><nav aria-label="Pages"><a href="./">Deskwave</a><a href="help.html">Help</a><a href="privacy-policy.html" aria-current=page>Privacy</a><a href="terms.html">Terms</a></nav></header>
 <main class="text">
 <h1>Privacy policy</h1>
-<p>For the Deskwave app for Android and the Deskwave program for Windows and Mac. In effect from December 27, 2026. Deskwave is made by TULAB Team, which decides how the data described here is used. Write to <a href="mailto:tulabteam@gmail.com">tulabteam@gmail.com</a>.</p>
+<p>For the Deskwave app for Android and the Deskwave program for Windows and Mac. In effect from December 28, 2026. Deskwave is made by TULAB Team, which decides how the data described here is used. Write to <a href="mailto:tulabteam@gmail.com">tulabteam@gmail.com</a>.</p>
 <h2>In short</h2>
 <ul>
 <li>There is no account. We don’t ask for your name, email or phone number.</li>
-<li>Your screen, what you type and your files go between your phone and the computer, encrypted all the way. We can’t see them.</li>
+<li>The screen, its sound, what you type, messages and files go between your own devices, or between you and the person you help, encrypted all the way. We can’t see or hear them.</li>
 <li>The free app shows ads from Google, and Google collects data for them. Premium shows none.</li>
 <li>We don’t sell your data for money. Sharing data for personalized ads can count as a “sale” or “sharing” under some US state laws. Your choices are below.</li>
 </ul>
 <h2>What stays on your devices</h2>
-<p>On your phone: the names and keys of your paired computers and where they were last found, your settings, whether Premium is on, and a list of past connections and file transfers (computer or person’s computer name, time, length, file name and size). Android’s cloud backup is off for Deskwave. We never receive any of this. Uninstalling the app deletes it.</p>
-<p>On the computer: the name and key of each paired phone, when it was paired and last seen, and your settings. A file that stopped halfway is kept for a day so it can go on. Removing a phone in Deskwave deletes its entry. The list stays in the Deskwave folder in your user profile (AppData\Local on Windows, Library/Application Support on a Mac) until you delete that folder.</p>
-<h2>What passes between phone and computer</h2>
-<p>The picture of the screen, mouse and key presses, files, commands such as Lock, and your phone’s name, so the person at the computer can tell who it is. All of it is encrypted from one device to the other. What you type is never written to a log.</p>
-<h2>Our relay</h2>
-<p>When the two aren’t on the same network, encrypted packets pass through a relay we run on Cloudflare. It can’t open them. To do its work it handles:</p>
+<p>On your phone: the names and keys of your paired computers and where they were last found, the network card addresses used to wake them, your settings, whether Premium is on, how many ads you watched for files, the names and keys of people’s computers you may help again, and a list of past connections and file transfers (computer or person’s computer name, time, length, file name and size). Android’s cloud backup is off for Deskwave. We never receive any of this. Uninstalling the app deletes it.</p>
+<p>Papers you scan stay in the app until they are sent or you throw them away. Then they’re deleted from the app.</p>
+<p>On the computer:</p>
 <ul>
-<li>internet (IP) addresses, to pass packets on, to stop floods of connections, and to help a phone find a computer that is showing a code in the same home</li>
+<li>the name and key of each paired phone or computer, when it was paired and last seen, and your settings</li>
+<li>the names and keys of people you allowed to ask again without a code</li>
+<li>Activity: who connected or tried to, when and for how long, what kind of thing they did, such as using the mouse or getting files, and the name of the last file each way. It’s kept for 90 days. It never holds what was typed, said or shown</li>
+<li>a file that stopped halfway, for a day, so it can go on</li>
+</ul>
+<p>These lists are in the Deskwave folder in your user profile (AppData\Local on Windows, Library/Application Support on a Mac) until you delete that folder. Removing a device in Deskwave deletes its entry.</p>
+<h2>What passes between the devices</h2>
+<p>The picture of the screen, the sound the computer plays if you turn that on, mouse and key presses, copied text and pictures, files, messages and drawn lines, what is playing, the battery, drives and temperature of the computer, commands such as Lock, and your device’s name, so the person at the computer can tell who it is. All of it is encrypted from one device to the other. What you type is never written to a log. Messages are gone when the session ends. Deskwave never uses the computer’s microphone.</p>
+<h2>Recordings</h2>
+<p>You can only record after the person at the computer agrees, and they can stop it at any time. The video, with the computer’s sound, is saved only on the device of the one who records. We never get it. Deleting it is up to whoever recorded.</p>
+<h2>Bank pages</h2>
+<p>While someone helps on a computer, Deskwave there checks the address and title of the open browser window, to hide pages of banks. This happens on that computer. The address isn’t saved and isn’t sent to anyone.</p>
+<h2>Opening a locked Windows computer</h2>
+<p>This is off until you turn it on at the computer. It adds a small part that Windows runs, which only lets in the paired devices you confirmed. It doesn’t save your Windows password. It writes each use down in Activity. Turning it off removes that part. The list of its uses stays on the computer.</p>
+<h2>Our relay</h2>
+<p>When the two can’t connect directly, encrypted packets pass through a relay we run on Cloudflare. It can’t open those packets. Computers with Deskwave open stay connected to it, so your devices can find them. To do its work it handles:</p>
+<ul>
+<li>internet (IP) addresses, to pass packets on, to stop floods of connections, and to help a device find a computer that is showing a code in the same home</li>
 <li>an ID made from the computer’s key, and the size and time of packets</li>
 <li>while a computer shows a code: that ID and the first digits of the code, kept for about 10 minutes</li>
 </ul>
@@ -44,7 +58,10 @@
 <h2>Other Google services in the app</h2>
 <ul>
 <li>Google Play handles payment for Premium. We don’t get your card details. The app asks Google Play whether Premium is active, and Google shows us order records, without your card.</li>
-<li>Google’s code scanner reads the pairing code. The camera picture is handled on your phone and Deskwave never gets it. Google collects device details, installation IDs and performance data to keep the scanner working.</li>
+<li>Google’s code scanner reads the pairing code. The camera picture is handled on your phone and Deskwave never gets it.</li>
+<li>Google’s document scanner takes the pictures when you scan papers. That also happens on your phone, and the pages then go to Deskwave.</li>
+<li>For both scanners, Google collects device details, installation IDs, and data about performance and errors to keep them working. It doesn’t collect your papers.</li>
+<li>When you press Speak, the speech service of your phone, often Google’s, listens and turns it into text. Its own privacy policy applies. Deskwave gets only the text.</li>
 </ul>
 <h2>When you write to us</h2>
 <p>We get your email address and what you wrote. We use it to answer you and to deal with abuse, and delete it when it’s no longer needed for that. You can ask us to delete it sooner.</p>
