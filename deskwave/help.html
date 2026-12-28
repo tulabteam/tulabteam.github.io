@@ -14,11 +14,23 @@
 <h1>Help</h1>
 <h2>Add your computer</h2>
 <ol>
-<li>On the computer, go to <a href="./#get">this site’s download part</a>, install Deskwave and open it.</li>
+<li>On the computer, go to <a href="./#get">this site’s download part</a>, download Deskwave and open it.</li>
 <li>On your phone, press Scan code and point it at the code on the computer. You can also type the 9 digits under it.</li>
 <li>Press Open.</li>
 </ol>
 <p>A code lasts 10 minutes. If yours has expired, press New code on the computer. If your phone can’t find the computer from the 9 digits, scan the code instead.</p>
+<h2 id="warning">Windows warns you about the file</h2>
+<p>Deskwave is new and its file isn’t signed yet, so browsers and Windows don’t know it. Go on only if you got it from this website, and only if installing it was your own idea or someone you know asked you to.</p>
+<ul>
+<li>Edge may say the file isn’t commonly downloaded. Open the menu next to it in the list of downloads and choose Keep.</li>
+<li>If a blue window says Windows protected your PC, press More info. Check that it says Deskwave.exe, then press Run anyway.</li>
+<li>If Windows blocks it and gives you no choice, Smart App Control is on. Leave it on, and don’t use this download on that PC.</li>
+<li>If Windows asks whether Deskwave may use your network, allow it on private networks.</li>
+</ul>
+<p>To be sure you have the right file, compare its SHA-256. In PowerShell: <code>Get-FileHash Deskwave.exe</code>. Version 1.0.0 has <code>2067235d9ecbd25ffe72879e1c18276f2b60b0bdd2e1bd32fd52459915201119</code></p>
+<h2>Update or remove it on Windows</h2>
+<p>Deskwave is one file, and nothing is installed. Move it out of Downloads to a place where you’ll find it again. To update it, close Deskwave, download it here again and replace the file. Your paired devices stay.</p>
+<p>To remove it, first turn off everything under When nobody is here, then close Deskwave and delete the file. Your list of paired devices is in the folder Deskwave under AppData\Local. Delete that too if you don’t want to keep it.</p>
 <h2>Use one computer from another</h2>
 <ol>
 <li>Open Deskwave on both computers. On the one you want to reach, choose This computer or This Mac to see its code.</li>
